@@ -1,0 +1,651 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  background: #080706;
+  color: #eee2cc;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ================= HOME ================= */
+
+.home-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    radial-gradient(circle at 50% 35%, #332515 0%, transparent 32%),
+    radial-gradient(circle at 15% 70%, #1b1209 0%, transparent 30%),
+    linear-gradient(120deg, #050403, #171008, #060504);
+}
+
+.home-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    radial-gradient(#d59b43 1px, transparent 1px);
+
+  background-size: 85px 85px;
+  opacity: .09;
+}
+
+.home-light {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+
+  border-radius: 50%;
+  filter: blur(120px);
+
+  pointer-events: none;
+}
+
+.light-one {
+  top: -250px;
+  left: -200px;
+  background: #8c5c1c;
+  opacity: .12;
+}
+
+.light-two {
+  bottom: -300px;
+  right: -200px;
+  background: #a36b20;
+  opacity: .1;
+}
+
+.home-content {
+  position: relative;
+  z-index: 2;
+
+  width: min(900px, 90%);
+
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.radio-logo {
+  font-size: 45px;
+  margin-bottom: 18px;
+
+  filter: drop-shadow(0 0 18px #a16c27);
+}
+
+.est {
+  font-family: "DM Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 6px;
+
+  color: #c7984d;
+}
+
+.home-title {
+  margin: 25px 0 10px;
+
+  line-height: .82;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(70px, 12vw, 145px);
+
+  letter-spacing: 2px;
+}
+
+.home-title span {
+  display: block;
+  color: #eee0c4;
+}
+
+.home-title strong {
+  display: block;
+  color: #d99b36;
+}
+
+.gold-line {
+  width: 240px;
+  height: 1px;
+
+  margin: 22px 0;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #c58b35,
+    transparent
+  );
+}
+
+.home-tagline {
+  margin: 0;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 21px;
+  color: #d9c4a3;
+}
+
+.home-quote {
+  margin: 25px 0 0;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  font-style: italic;
+
+  color: #8f806c;
+}
+
+.enter-button {
+  width: 280px;
+  height: 62px;
+
+  margin-top: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 28px;
+
+  border: 1px solid #b77e2d;
+  border-radius: 5px;
+
+  background: rgba(42, 26, 10, .65);
+
+  color: #e5b45e;
+
+  font-family: "DM Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 3px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 0 25px rgba(187, 126, 45, .08);
+
+  transition: .3s;
+}
+
+.enter-button b {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.enter-button:hover {
+  background: #d79b3a;
+  color: #171008;
+
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 15px 45px rgba(215, 155, 58, .25);
+}
+
+.home-note {
+  margin-top: 20px;
+
+  font-family: "DM Mono", monospace;
+
+  font-size: 10px;
+  letter-spacing: 2px;
+
+  color: #615547;
+}
+
+.step-inside {
+  margin-top: 38px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+
+  font-family: "DM Mono", monospace;
+
+  font-size: 10px;
+  letter-spacing: 4px;
+
+  color: #806b50;
+}
+
+/* ================= MUSIC PAGE ================= */
+
+.music-page {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(circle at 80% 15%, #3b2a19, transparent 30%),
+    #0b0b0a;
+}
+
+.music-nav {
+  height: 75px;
+
+  padding: 0 7%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  border-bottom: 1px solid #29241e;
+}
+
+.back-button {
+  border: 0;
+  background: transparent;
+
+  color: #9b8c78;
+
+  font-family: "DM Mono", monospace;
+
+  cursor: pointer;
+}
+
+.music-logo {
+  color: #d9a44c;
+
+  font-family: "DM Mono", monospace;
+  letter-spacing: 3px;
+}
+
+.live {
+  color: #d96b50;
+
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.player-section {
+  max-width: 1200px;
+
+  margin: auto;
+  padding: 90px 40px;
+
+  display: grid;
+  grid-template-columns: 1fr 430px;
+
+  align-items: center;
+
+  gap: 80px;
+}
+
+.player-info small,
+.choice-heading small {
+  font-family: "DM Mono", monospace;
+
+  color: #a77937;
+  letter-spacing: 4px;
+}
+
+.player-info p:first-child {
+  font-family: "DM Mono", monospace;
+
+  color: #a77937;
+
+  letter-spacing: 4px;
+  font-size: 10px;
+}
+
+.player-info h1 {
+  font-family: "Playfair Display", serif;
+
+  font-size: clamp(50px, 6vw, 80px);
+
+  line-height: .95;
+}
+
+.player-info h1 span {
+  color: #d9a34b;
+}
+
+.player-subtitle {
+  max-width: 450px;
+
+  color: #777066;
+
+  line-height: 1.7;
+}
+
+.radio-player {
+  padding: 25px;
+
+  border: 1px solid #58472f;
+  border-radius: 20px;
+
+  background: linear-gradient(
+    145deg,
+    #403528,
+    #191511
+  );
+
+  box-shadow: 0 30px 70px rgba(0,0,0,.5);
+}
+
+.player-top {
+  display: flex;
+  justify-content: space-between;
+
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+  letter-spacing: 2px;
+
+  color: #aaa08d;
+}
+
+.player-screen {
+  margin-top: 20px;
+
+  min-height: 190px;
+
+  padding: 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  background: #0d110e;
+
+  border: 5px solid #504335;
+  border-radius: 10px;
+}
+
+.vinyl {
+  width: 65px;
+  height: 65px;
+
+  border-radius: 50%;
+
+  display: grid;
+  place-items: center;
+
+  background:
+    radial-gradient(
+      circle,
+      #d7ae5b 0 8%,
+      #292219 9% 28%,
+      #b2853e 30% 32%,
+      #10100e 34%
+    );
+
+  color: #d7ae5b;
+
+  font-size: 22px;
+}
+
+.player-screen h2 {
+  margin: 0 0 7px;
+  color: #d6d994;
+}
+
+.player-screen p {
+  margin: 0;
+
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+
+  color: #777c5d;
+}
+
+.player-controls {
+  margin: 25px 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 25px;
+}
+
+.player-controls button {
+  border: 0;
+  background: transparent;
+
+  color: #c5b7a2;
+
+  font-size: 18px;
+
+  cursor: pointer;
+}
+
+.player-controls .main-play {
+  width: 65px;
+  height: 65px;
+
+  border-radius: 50%;
+
+  background: #dfb45e;
+
+  color: #21180c;
+}
+
+.player-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-family: "DM Mono", monospace;
+  font-size: 9px;
+
+  color: #777066;
+}
+
+.player-progress div {
+  flex: 1;
+  height: 3px;
+
+  background: #514638;
+}
+
+.player-progress i {
+  display: block;
+
+  width: 30%;
+  height: 100%;
+
+  background: #dbaa52;
+}
+
+/* ================= CHOICES ================= */
+
+.choices {
+  max-width: 1100px;
+
+  margin: auto;
+
+  padding: 50px 40px 120px;
+}
+
+.choice-heading {
+  margin-bottom: 25px;
+}
+
+.choice-heading h2 {
+  margin: 10px 0 0;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 32px;
+}
+
+.choice-grid {
+  display: grid;
+
+  gap: 14px;
+}
+
+.atmosphere-grid {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.mood-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.choice {
+  position: relative;
+
+  min-height: 120px;
+
+  border: 1px solid #302a23;
+  border-radius: 14px;
+
+  background: #15120f;
+
+  color: #9b9184;
+
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  transition: .25s;
+}
+
+.choice span {
+  font-size: 29px;
+}
+
+.choice strong {
+  font-size: 12px;
+}
+
+.choice:hover {
+  transform: translateY(-4px);
+  border-color: #80623b;
+}
+
+.choice.selected {
+  border-color: #d8a64e;
+
+  background:
+    linear-gradient(
+      145deg,
+      #49351e,
+      #1b1510
+    );
+
+  color: #edc878;
+
+  box-shadow:
+    0 12px 30px rgba(0,0,0,.25);
+}
+
+.choice > b {
+  position: absolute;
+
+  top: 8px;
+  right: 9px;
+
+  width: 20px;
+  height: 20px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: #d8a64e;
+  color: #1d150b;
+
+  font-size: 11px;
+}
+
+.mood-heading {
+  margin-top: 75px;
+}
+
+.play-vibe {
+  display: block;
+
+  margin: 55px auto 0;
+
+  padding: 17px 40px;
+
+  border: 0;
+  border-radius: 40px;
+
+  background: #dfb45e;
+  color: #21180c;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: .25s;
+}
+
+.play-vibe:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 35px rgba(223,180,94,.2);
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 850px) {
+
+  .player-section {
+    grid-template-columns: 1fr;
+  }
+
+  .atmosphere-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .mood-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+
+  .home-title {
+    font-size: 65px;
+  }
+
+  .player-section {
+    padding: 60px 20px;
+  }
+
+  .choices {
+    padding: 40px 20px 80px;
+  }
+
+  .atmosphere-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
